@@ -1,0 +1,1753 @@
+[
+  {
+    "id": "CE01",
+    "overgeneralization_examined": "所有综述均应按主题论点组织Results",
+    "actual_condition_or_countercase": "定量Meta常以证据流程、样本、估计、异质性和敏感性递进；结果段首先准确呈现分析，解释可放讨论。",
+    "effect_on_rule": "RV03/RV05增加统计结果段分支，不把主题判断句规定为每段首句。",
+    "countercase_type": "structural_variation",
+    "source_records": [
+      {
+        "ordinal": 23,
+        "paper_id": "P0e9ae7c853e1",
+        "title": "The impact of delayed treatment of uncomplicated P. falciparum malaria on progression to severe malaria: A systematic review and a pooled multicentre individual-patient meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "j00009",
+          "j00010",
+          "j00046"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 91,
+        "paper_id": "P499a2367f7e2",
+        "title": "A META-ANALYSIS OF THE EFFECTS OF ORGANIZATIONAL BEHAVIOR MODIFICATION ON TASK PERFORMANCE, 1975-95",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "pdf-p002-abstract",
+          "b00015",
+          "b00031"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 277,
+        "paper_id": "Pe3e77fad757c",
+        "title": "Digital health interventions for perioperative patient-reported outcomes: a network meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par2",
+          "Par1",
+          "Par19",
+          "Par9",
+          "Par10",
+          "Par11",
+          "Par12"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 293,
+        "paper_id": "Pf05417420c0a",
+        "title": "Individual versus group-based interventions: a systematic review and meta-analysis of physical activity, functional, psychosocial and health outcomes",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par3",
+          "Par1",
+          "Par60",
+          "Par26",
+          "Par33",
+          "Par39",
+          "Par40",
+          "Par46"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      }
+    ]
+  },
+  {
+    "id": "CE02",
+    "overgeneralization_examined": "每段必须综合多篇，单项详解与重复例子都应删除",
+    "actual_condition_or_countercase": "教程详解一种工具、重复最小例逐次放宽假设能承担理解任务；应删无功能重复而非全部重用。",
+    "effect_on_rule": "RV05/RV12保留单工具教学、枢纽案例和递进复用例外。",
+    "countercase_type": "functional_countercase",
+    "source_records": [
+      {
+        "ordinal": 160,
+        "paper_id": "P7ff6eeec6840",
+        "title": "Economic Games: An Introduction and Guide for Research",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00010",
+          "b00024",
+          "b00115"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 175,
+        "paper_id": "P8fc494953517",
+        "title": "Scanless two-photon excitation with temporal focusing",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00020",
+          "b00031",
+          "b00098"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 180,
+        "paper_id": "P9346742b1e4e",
+        "title": "Sample Size Justification",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00006",
+          "b00040",
+          "b00032"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 273,
+        "paper_id": "Pe162dc757420",
+        "title": "Multidimensional terahertz probes of quantum materials",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00006",
+          "b00020",
+          "b00084"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 278,
+        "paper_id": "Pe3f8b90800d9",
+        "title": "Causal inference on human behaviour",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00004",
+          "b00030",
+          "b00144"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 298,
+        "paper_id": "Pf2baa67cc1e8",
+        "title": "Theoretical and computational tools to model multistable gene regulatory networks",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00024",
+          "b00082",
+          "b00343"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      }
+    ]
+  },
+  {
+    "id": "CE03",
+    "overgeneralization_examined": "好的综述一律避免年代顺序",
+    "actual_condition_or_countercase": "真实能力或概念演进可由时间顺序解释；只有年代/作者清单未交代变化意义才需要重构。",
+    "effect_on_rule": "RV03按理解依赖选结构，历史线可与横向主题交叉。",
+    "countercase_type": "structural_variation",
+    "source_records": [
+      {
+        "ordinal": 5,
+        "paper_id": "P01fba428f5a2",
+        "title": "The Evolution of Research in MIS Quarterly Over Five Decades",
+        "screening_stratum": "review_hybrid_or_evidence_reanalysis",
+        "inspected_annotation_units": [
+          "b00001",
+          "b00004"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 115,
+        "paper_id": "P588f5c655488",
+        "title": "Dynamics of ER stress-induced gene regulation in plants",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00012",
+          "b00019",
+          "b00051"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 249,
+        "paper_id": "Pcd0030c7d4b5",
+        "title": "Forty Years of Management Information Systems From the Window of MIS Quarterly",
+        "screening_stratum": "review_hybrid_or_evidence_reanalysis",
+        "inspected_annotation_units": [
+          "b00008",
+          "b00011",
+          "b00143"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 252,
+        "paper_id": "Pd2d75b81df1a",
+        "title": "Exploring Quantum Materials with Resonant Inelastic X-Ray Scattering",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00014",
+          "b00017",
+          "b00122",
+          "b00107"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      }
+    ]
+  },
+  {
+    "id": "CE04",
+    "overgeneralization_examined": "综述只能转述旧研究，不能产生新结果",
+    "actual_condition_or_countercase": "Meta/IPD、文献计量、专家判断、作者模拟和新benchmark均可产生本综述的新分析；须与旧发现和示范分开。",
+    "effect_on_rule": "RV09/RV11改写，新增RV19按证据轨道组织作者分析。",
+    "countercase_type": "scope_revision",
+    "source_records": [
+      {
+        "ordinal": 23,
+        "paper_id": "P0e9ae7c853e1",
+        "title": "The impact of delayed treatment of uncomplicated P. falciparum malaria on progression to severe malaria: A systematic review and a pooled multicentre individual-patient meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "j00009",
+          "j00010",
+          "j00046"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 76,
+        "paper_id": "P3bb4fdedf103",
+        "title": "An empirical evaluation of the impact scenario of pooling bodies of evidence from randomized controlled trials and cohort studies in medical research",
+        "screening_stratum": "review_hybrid_or_evidence_reanalysis",
+        "inspected_annotation_units": [
+          "b00029",
+          "b00028",
+          "b00064"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 198,
+        "paper_id": "Pa18105e23322",
+        "title": "Learning to Optimize: A Primer and A Benchmark",
+        "screening_stratum": "review_hybrid_or_evidence_reanalysis",
+        "inspected_annotation_units": [
+          "b00010",
+          "b00046",
+          "b00268"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 255,
+        "paper_id": "Pd4868a027a61",
+        "title": "Drug discovery with explainable artificial intelligence",
+        "screening_stratum": "review_hybrid_or_evidence_reanalysis",
+        "inspected_annotation_units": [
+          "b00004",
+          "b00069",
+          "b00074"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 264,
+        "paper_id": "Pddbcfaf971a0",
+        "title": "Implications of reducing antibiotic treatment duration for antimicrobial resistance in hospital settings: A modelling study and meta-analysis",
+        "screening_stratum": "review_hybrid_or_evidence_reanalysis",
+        "inspected_annotation_units": [
+          "j00008",
+          "j00002",
+          "j00057"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 290,
+        "paper_id": "Pec7e507a6376",
+        "title": "Expert review of the science underlying nature-based climate solutions",
+        "screening_stratum": "review_hybrid_or_evidence_reanalysis",
+        "inspected_annotation_units": [
+          "b00003",
+          "b00004",
+          "b00087"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 300,
+        "paper_id": "Pf3ac95af41f9",
+        "title": "Evaluating agreement between bodies of evidence from randomized controlled trials and cohort studies in medical research: a meta-epidemiological study",
+        "screening_stratum": "review_hybrid_or_evidence_reanalysis",
+        "inspected_annotation_units": [
+          "b00006",
+          "b00026",
+          "b00082"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      }
+    ]
+  },
+  {
+    "id": "CE05",
+    "overgeneralization_examined": "整篇综述必须有独立摘要和Conclusion标题",
+    "actual_condition_or_countercase": "方法编辑综述可无作者摘要，Perspective可末展望一句收束，部分Meta在Discussion末承担结论。",
+    "effect_on_rule": "RV14/RV15按实际体裁和目标要求检查功能，不以缺题头判缺内容。",
+    "countercase_type": "structural_variation",
+    "source_records": [
+      {
+        "ordinal": 236,
+        "paper_id": "Pbc72e6914239",
+        "title": "PUBLISHING MULTIMETHOD RESEARCH IN AMJ: A REVIEW AND BEST-PRACTICE RECOMMENDATIONS",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00003",
+          "b00004",
+          "b00037"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 263,
+        "paper_id": "Pdbe51e9191d1",
+        "title": "AI and innovation in clinical trials",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par2",
+          "Par14",
+          "Par27"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 273,
+        "paper_id": "Pe162dc757420",
+        "title": "Multidimensional terahertz probes of quantum materials",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00006",
+          "b00020",
+          "b00084"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 286,
+        "paper_id": "Pe9c466e55a98",
+        "title": "Wireless communications sensing and security above 100 GHz",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par3",
+          "Par8",
+          "Par32"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 306,
+        "paper_id": "Pf8b57edcd9de",
+        "title": "Sexual selection in females and the evolution of polyandry",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "j00002",
+          "j00006",
+          "j00021"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      }
+    ]
+  },
+  {
+    "id": "CE06",
+    "overgeneralization_examined": "同一标签或一个百分比表格即可直接排名",
+    "actual_condition_or_countercase": "同名不同构念、不同归一化/环境/时间窗、组件不同和临床阈值不同都会改变比较意义。",
+    "effect_on_rule": "RV02/RV06明确先比较对象，复杂性和新颖性不自动给优越结论。",
+    "countercase_type": "comparability_limit",
+    "source_records": [
+      {
+        "ordinal": 14,
+        "paper_id": "P0a685c6758f5",
+        "title": "The association between morphological awareness and reading comprehension in children: A systematic review and meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00011",
+          "b00020",
+          "b00116"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 75,
+        "paper_id": "P3ab4879da06c",
+        "title": "Chimeric antigen receptor signaling: Functional consequences and design implications",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00006",
+          "b00014",
+          "b00033"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 101,
+        "paper_id": "P51b0e395b39f",
+        "title": "Meta-analysis of randomized controlled trials examining social comparison as a behaviour change technique across the behavioural sciences",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par25",
+          "Par4",
+          "Par28"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 228,
+        "paper_id": "Pb6e03bad6854",
+        "title": "High- entropy alloy electrocatalysts go to (sub- )nanoscale",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00005",
+          "b00029",
+          "b00088"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 277,
+        "paper_id": "Pe3e77fad757c",
+        "title": "Digital health interventions for perioperative patient-reported outcomes: a network meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par2",
+          "Par1",
+          "Par19",
+          "Par9",
+          "Par10",
+          "Par11",
+          "Par12"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      }
+    ]
+  },
+  {
+    "id": "CE07",
+    "overgeneralization_examined": "P值显著、置信区间窄或排名高就等于高确定性/有重要价值",
+    "actual_condition_or_countercase": "研究级质量、结局级确定性、临床重要性和网络排序分别回答不同问题；窄CI也可能有高异质与覆盖偏差。",
+    "effect_on_rule": "新增RV20，RV17区分不同不确定性来源与解释层次。",
+    "countercase_type": "inference_limit",
+    "source_records": [
+      {
+        "ordinal": 35,
+        "paper_id": "P18a131d52705",
+        "title": "Effects of ketogenic diet on health outcomes: an umbrella review of meta-analyses of randomized clinical trials",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00022",
+          "b00004",
+          "b00015",
+          "b00005",
+          "b00013",
+          "b00016",
+          "b00018"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 38,
+        "paper_id": "P1bdb67174054",
+        "title": "Efficacy of digital interventions for smoking cessation by type and method: a systematic review and network meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par1",
+          "Par5",
+          "Par23",
+          "Par14",
+          "Par42"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 41,
+        "paper_id": "P1e896c7b4a18",
+        "title": "Global incidence and characteristics of spinal cord injury since 2000–2021: a systematic review and meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00027",
+          "b00007",
+          "b00067"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 277,
+        "paper_id": "Pe3e77fad757c",
+        "title": "Digital health interventions for perioperative patient-reported outcomes: a network meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par2",
+          "Par1",
+          "Par19",
+          "Par9",
+          "Par10",
+          "Par11",
+          "Par12"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 284,
+        "paper_id": "Pe95bb1234d99",
+        "title": "Identifying patterns of reported findings on long-term cardiac complications of COVID-19: a systematic review and meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00015",
+          "b00018",
+          "b00065"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      }
+    ]
+  },
+  {
+    "id": "CE08",
+    "overgeneralization_examined": "不显著就相同；或任何时候都不能表达等效",
+    "actual_condition_or_countercase": "未检出不证明相同，但正式等效检验在给定边界和具体模型内可支持实用等效；其余结果仍可未决。",
+    "effect_on_rule": "RV08/RV17给差异、未检出、界内等效、精度不足四种写作分支。",
+    "countercase_type": "inferential_countercase",
+    "source_records": [
+      {
+        "ordinal": 109,
+        "paper_id": "P56399c16df5c",
+        "title": "Changes in parental smoking during pregnancy and risks of adverse birth outcomes and childhood overweight in Europe and North America: An individual participant data meta-analysis of 229,000 singleton births",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "j00006",
+          "j00003",
+          "j00035"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 181,
+        "paper_id": "P9372362ec845",
+        "title": "Effectiveness of early rhythm control in improving clinical outcomes in patients with atrial fibrillation: a systematic review and meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00014",
+          "b00015",
+          "b00051"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 293,
+        "paper_id": "Pf05417420c0a",
+        "title": "Individual versus group-based interventions: a systematic review and meta-analysis of physical activity, functional, psychosocial and health outcomes",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par3",
+          "Par1",
+          "Par60",
+          "Par26",
+          "Par33",
+          "Par39",
+          "Par40",
+          "Par46"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 300,
+        "paper_id": "Pf3ac95af41f9",
+        "title": "Evaluating agreement between bodies of evidence from randomized controlled trials and cohort studies in medical research: a meta-epidemiological study",
+        "screening_stratum": "review_hybrid_or_evidence_reanalysis",
+        "inspected_annotation_units": [
+          "b00006",
+          "b00026",
+          "b00082"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      }
+    ]
+  },
+  {
+    "id": "CE09",
+    "overgeneralization_examined": "异质性高就一律定性；系统综述必定有Meta",
+    "actual_condition_or_countercase": "异质性需回到问题和模型判断；有的系统综述全定性，有的同篇分流可池化与叙述子集。",
+    "effect_on_rule": "RV04按真实分析分流组织，不能将不能池化写成未纳入全部综述。",
+    "countercase_type": "method_scope_variation",
+    "source_records": [
+      {
+        "ordinal": 16,
+        "paper_id": "P0b665ceb733a",
+        "title": "The impacts of open inquiry on students’ learning in science: A systematic literature review",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00013",
+          "b00012",
+          "b00094"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 82,
+        "paper_id": "P40fd4b4e447b",
+        "title": "Theoretical Analysis of the Relationship Between Climate Change and Sustainable Development",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00038",
+          "b00025",
+          "b00108"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 242,
+        "paper_id": "Pc459c77178c7",
+        "title": "The association between maternal body mass index and child obesity: A systematic review and meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "j00001",
+          "j00003",
+          "j00033",
+          "j00002",
+          "j00012",
+          "j00013",
+          "j00019",
+          "j00024"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 308,
+        "paper_id": "Pfd72f0b8d6ef",
+        "title": "Bat responses to climate change: a systematic review",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "j00003",
+          "j00007",
+          "j00044"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      }
+    ]
+  },
+  {
+    "id": "CE10",
+    "overgeneralization_examined": "文献/效应/人次/代码数和多个Meta样本都可相加",
+    "actual_condition_or_countercase": "一个研究可多结局，多报告可同队列，伞状综述会复用原试验，编码与地理分类可重叠。",
+    "effect_on_rule": "RV10收窄到分布用途；新增RV18记录证据单元与独立性。",
+    "countercase_type": "unit_dependency_limit",
+    "source_records": [
+      {
+        "ordinal": 35,
+        "paper_id": "P18a131d52705",
+        "title": "Effects of ketogenic diet on health outcomes: an umbrella review of meta-analyses of randomized clinical trials",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00022",
+          "b00004",
+          "b00015",
+          "b00005",
+          "b00013",
+          "b00016",
+          "b00018"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 52,
+        "paper_id": "P268105c620da",
+        "title": "Sensor-based digital health technologies to capture endpoints in recent clinical trials: a scoping review",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par1",
+          "Par17"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 161,
+        "paper_id": "P80ceaafb252b",
+        "title": "A quantitative analysis of global AI medical studies: gaps in randomized controlled trials",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par30",
+          "Par2",
+          "Par35",
+          "Par1",
+          "Par3",
+          "Par32",
+          "Par33"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 242,
+        "paper_id": "Pc459c77178c7",
+        "title": "The association between maternal body mass index and child obesity: A systematic review and meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "j00001",
+          "j00003",
+          "j00033",
+          "j00002",
+          "j00012",
+          "j00013",
+          "j00019",
+          "j00024"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 293,
+        "paper_id": "Pf05417420c0a",
+        "title": "Individual versus group-based interventions: a systematic review and meta-analysis of physical activity, functional, psychosocial and health outcomes",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par3",
+          "Par1",
+          "Par60",
+          "Par26",
+          "Par33",
+          "Par39",
+          "Par40",
+          "Par46"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 306,
+        "paper_id": "Pf8b57edcd9de",
+        "title": "Sexual selection in females and the evolution of polyandry",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "j00002",
+          "j00006",
+          "j00021"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      }
+    ]
+  },
+  {
+    "id": "CE11",
+    "overgeneralization_examined": "相同方法多次得到相近估计就已解决偏倚",
+    "actual_condition_or_countercase": "会聚可共同偏，同一资料的不同模型也不独立；多模型和敏感性仅检验其覆盖的条件。",
+    "effect_on_rule": "RV07/RV09/RV20说明稳健性对象与剩余解释，不把一致性升级真值证明。",
+    "countercase_type": "inference_limit",
+    "source_records": [
+      {
+        "ordinal": 10,
+        "paper_id": "P0682d2097a57",
+        "title": "A systematic review and meta-analysis of the effectiveness of social norms messaging approaches for improving health behaviours in developed countries",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par3",
+          "Par1",
+          "Par104"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 264,
+        "paper_id": "Pddbcfaf971a0",
+        "title": "Implications of reducing antibiotic treatment duration for antimicrobial resistance in hospital settings: A modelling study and meta-analysis",
+        "screening_stratum": "review_hybrid_or_evidence_reanalysis",
+        "inspected_annotation_units": [
+          "j00008",
+          "j00002",
+          "j00057"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 278,
+        "paper_id": "Pe3f8b90800d9",
+        "title": "Causal inference on human behaviour",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00004",
+          "b00030",
+          "b00144"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 300,
+        "paper_id": "Pf3ac95af41f9",
+        "title": "Evaluating agreement between bodies of evidence from randomized controlled trials and cohort studies in medical research: a meta-epidemiological study",
+        "screening_stratum": "review_hybrid_or_evidence_reanalysis",
+        "inspected_annotation_units": [
+          "b00006",
+          "b00026",
+          "b00082"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      }
+    ]
+  },
+  {
+    "id": "CE12",
+    "overgeneralization_examined": "凡已发表句子和数字均可作为正向范式",
+    "actual_condition_or_countercase": "部分来源有SMD被写成days、零结果压缩遗漏、过强因果、MID边界或图文计数冲突；出版状态不保证这些表达正确。",
+    "effect_on_rule": "保留论证功能，具体错误作来源反面例；不把源错误认作规则的反证或推荐例句。",
+    "countercase_type": "source_defect_not_logical_counterexample",
+    "source_records": [
+      {
+        "ordinal": 16,
+        "paper_id": "P0b665ceb733a",
+        "title": "The impacts of open inquiry on students’ learning in science: A systematic literature review",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00013",
+          "b00012",
+          "b00094"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 171,
+        "paper_id": "P898b844e47e4",
+        "title": "Severe mental illness and health service utilisation for nonpsychiatric medical disorders: A systematic review and meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "j00008",
+          "j00003",
+          "j00057"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 184,
+        "paper_id": "P94bf3944699d",
+        "title": "Clinical outcomes of digital sensor alerting systems in remote monitoring: a systematic review and meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par2",
+          "Par1",
+          "Par29"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 218,
+        "paper_id": "Pafd09c588a7c",
+        "title": "The effects of over-reliance on AI dialogue systems on students’ cognitive abilities: a systematic review",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00006",
+          "b00018",
+          "b00134"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 250,
+        "paper_id": "Pcd91860087fd",
+        "title": "Clinical trials for digital health interventions: a rapid review of study independence and the developer effect",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00007",
+          "b00008",
+          "b00045"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 277,
+        "paper_id": "Pe3e77fad757c",
+        "title": "Digital health interventions for perioperative patient-reported outcomes: a network meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par2",
+          "Par1",
+          "Par19",
+          "Par9",
+          "Par10",
+          "Par11",
+          "Par12"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 284,
+        "paper_id": "Pe95bb1234d99",
+        "title": "Identifying patterns of reported findings on long-term cardiac complications of COVID-19: a systematic review and meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00015",
+          "b00018",
+          "b00065"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      }
+    ]
+  },
+  {
+    "id": "CE13",
+    "overgeneralization_examined": "所有综述的材料只能是已发表论文",
+    "actual_condition_or_countercase": "病例地点综合还可能含机构、地方知识和媒体，混合论文可有未发表监测或专家判断；不同来源须各自定位。",
+    "effect_on_rule": "RV04/RV09明确材料路径，RV19分开新采集与旧证据，不能假称统一系统样本。",
+    "countercase_type": "source_scope_variation",
+    "source_records": [
+      {
+        "ordinal": 125,
+        "paper_id": "P635bdb81ad20",
+        "title": "Challenges and Opportunities for Psychological Research in the Majority World",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00012",
+          "b00011",
+          "b00074"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 126,
+        "paper_id": "P64b98845c426",
+        "title": "Global burden of influenza-associated lower respiratory tract infections and hospitalizations among adults: A systematic review and meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "j00010",
+          "j00006",
+          "j00033"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 166,
+        "paper_id": "P84b453165a46",
+        "title": "Extreme climate change hazards and impacts on European coastal cities: A review",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00023",
+          "b00022",
+          "b00077"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 290,
+        "paper_id": "Pec7e507a6376",
+        "title": "Expert review of the science underlying nature-based climate solutions",
+        "screening_stratum": "review_hybrid_or_evidence_reanalysis",
+        "inspected_annotation_units": [
+          "b00003",
+          "b00004",
+          "b00087"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      }
+    ]
+  },
+  {
+    "id": "CE14",
+    "overgeneralization_examined": "方法应固定前置，统计与讨论必须拆章",
+    "actual_condition_or_countercase": "多篇系统/NMA/IPD方法后置；计量论文结果讨论合写；功能完整性应依实际框架和阅读依赖判断。",
+    "effect_on_rule": "RV03保留真实体裁和前置必要定义；不按统一章节次序判质量。",
+    "countercase_type": "structural_variation",
+    "source_records": [
+      {
+        "ordinal": 38,
+        "paper_id": "P1bdb67174054",
+        "title": "Efficacy of digital interventions for smoking cessation by type and method: a systematic review and network meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par1",
+          "Par5",
+          "Par23",
+          "Par14",
+          "Par42"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 140,
+        "paper_id": "P6d1a52ee19f7",
+        "title": "Impact of artificial intelligence on cardiovascular workflow, engagement, and outcomes: a systematic review",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par1",
+          "Par4",
+          "Par35"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 249,
+        "paper_id": "Pcd0030c7d4b5",
+        "title": "Forty Years of Management Information Systems From the Window of MIS Quarterly",
+        "screening_stratum": "review_hybrid_or_evidence_reanalysis",
+        "inspected_annotation_units": [
+          "b00008",
+          "b00011",
+          "b00143"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 250,
+        "paper_id": "Pcd91860087fd",
+        "title": "Clinical trials for digital health interventions: a rapid review of study independence and the developer effect",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "b00007",
+          "b00008",
+          "b00045"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 277,
+        "paper_id": "Pe3e77fad757c",
+        "title": "Digital health interventions for perioperative patient-reported outcomes: a network meta-analysis",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "Par2",
+          "Par1",
+          "Par19",
+          "Par9",
+          "Par10",
+          "Par11",
+          "Par12"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      },
+      {
+        "ordinal": 306,
+        "paper_id": "Pf8b57edcd9de",
+        "title": "Sexual selection in females and the evolution of polyandry",
+        "screening_stratum": "review_primary",
+        "inspected_annotation_units": [
+          "j00002",
+          "j00006",
+          "j00021"
+        ],
+        "evidence_scope": "逐篇分析备忘与所列标注"
+      }
+    ]
+  },
+  {
+    "id": "CE15",
+    "overgeneralization_examined": "题名含Meta或有文献回顾就是综述",
+    "actual_condition_or_countercase": "新多实验室复制、GWAS多队列合并、原始数据benchmark及原创实验附局部Meta不等主体文献综述。",
+    "effect_on_rule": "全309人工筛选台账明确排除，混合层也不冒充纯综述。",
+    "countercase_type": "screening_boundary",
+    "source_records": [
+      {
+        "ordinal": 62,
+        "paper_id": "P3190e6d1f43c",
+        "title": "Cancer cells impair monocyte-mediated T cell stimulation to evade immunity",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [],
+        "evidence_scope": "已核体裁与全309筛选决定，不冒充本轮深读其全部段落"
+      },
+      {
+        "ordinal": 141,
+        "paper_id": "P6dd1ed22793c",
+        "title": "Many Labs 4: Failure to Replicate Mortality Salience Effect With and Without Original Author Involvement",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [],
+        "evidence_scope": "已核体裁与全309筛选决定，不冒充本轮深读其全部段落"
+      },
+      {
+        "ordinal": 188,
+        "paper_id": "P9957b0912377",
+        "title": "Multi-population genome-wide association study implicates immune and non-immune factors in pediatric steroid-sensitive nephrotic syndrome",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [],
+        "evidence_scope": "已核体裁与全309筛选决定，不冒充本轮深读其全部段落"
+      },
+      {
+        "ordinal": 230,
+        "paper_id": "Pb75ad8168412",
+        "title": "Meta-analysis defines principles for the design and analysis of co-fractionation mass spectrometry experiments",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [],
+        "evidence_scope": "已核体裁与全309筛选决定，不冒充本轮深读其全部段落"
+      }
+    ]
+  },
+  {
+    "id": "CE16",
+    "overgeneralization_examined": "只有综述论文才提供综述写作依据，且Related Work必须前置独立成章",
+    "actual_condition_or_countercase": "研究论文可把综合融入引言、置于引言小节或独立后置；理论定义可以另负任务。",
+    "effect_on_rule": "RV01 RV03 RV21 RV22",
+    "countercase_type": "体裁/位置变体",
+    "source_records": [
+      {
+        "ordinal": 46,
+        "paper_id": "P2203c69f3d31",
+        "title": "Score-based Causal Representation Learning: Linear and General Transformations",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00046",
+          "b00057",
+          "b00047",
+          "b00051",
+          "b00056"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 219,
+        "paper_id": "Pb013f8c33f08",
+        "title": "Reciprocal Human-Machine Learning: A Theory and an Instantiation for the Case of Message Classification",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00015",
+          "b00156"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 240,
+        "paper_id": "Pc2cb11b8708d",
+        "title": "A data-driven approach to multi-stage stochastic linear optimization",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00010",
+          "b00023",
+          "b00017",
+          "b00020",
+          "b00021",
+          "b00022"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 247,
+        "paper_id": "Pc890029f3acb",
+        "title": "Mentored Learning: Improving Generalization and Convergence of Student Learner via Teaching Feedback",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00008",
+          "b00087",
+          "b00079",
+          "b00083",
+          "b00084"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 253,
+        "paper_id": "Pd3ad9115ae19",
+        "title": "The Impact of Input and Output Farm Subsidies on Farmer Welfare, Income Disparity, and Consumer Surplus",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00015",
+          "b00036",
+          "b00029",
+          "b00034"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      }
+    ]
+  },
+  {
+    "id": "CE17",
+    "overgeneralization_examined": "引言必须预告结果、贡献清单和章节路线",
+    "actual_condition_or_countercase": "目的收束、长结果预告、综述末贡献和无路线图均实际存在，依读者需要选择。",
+    "effect_on_rule": "RV14 RV15 RV22",
+    "countercase_type": "功能变体",
+    "source_records": [
+      {
+        "ordinal": 4,
+        "paper_id": "P01d04200a400",
+        "title": "Activation of cell-free mtDNA-TLR9 signaling mediates chronic stress-induced social behavior deficits",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "Par2",
+          "Par5"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 47,
+        "paper_id": "P22d83875bc81",
+        "title": "Effectiveness of a primary care-based integrated mobile health intervention for stroke management in rural China (SINEMA): A cluster-randomized controlled trial",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "j00009",
+          "j00011"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 55,
+        "paper_id": "P28909cc3cba5",
+        "title": "Synaptic connectome of a neurosecretory network in the Drosophila brain",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00014",
+          "b00017"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 253,
+        "paper_id": "Pd3ad9115ae19",
+        "title": "The Impact of Input and Output Farm Subsidies on Farmer Welfare, Income Disparity, and Consumer Surplus",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00015",
+          "b00036",
+          "b00029",
+          "b00034"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 266,
+        "paper_id": "Pde71bc8be804",
+        "title": "THE RAPID ADOPTION OF GENERATIVE AI",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00014",
+          "b00030"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 295,
+        "paper_id": "Pf0d2343042f3",
+        "title": "Climate Change, Firm Performance, and Investor Surprises",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00010",
+          "b00052"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 296,
+        "paper_id": "Pf227b97d10c2",
+        "title": "A Model of Cryptocurrencies",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00014",
+          "b00028"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 297,
+        "paper_id": "Pf2a7d44af828",
+        "title": "Association between pre-pregnancy maternal stress and small for gestational age: a population-based retrospective cohort study",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00012",
+          "b00014"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      }
+    ]
+  },
+  {
+    "id": "CE18",
+    "overgeneralization_examined": "理论综述都须推出编号假设，且候选机制就是已证机制",
+    "actual_condition_or_countercase": "有正式预测、非互斥子假说、无编号理论展开及目的/估计任务；理论与实证身份要分。",
+    "effect_on_rule": "RV09 RV21 RV22 RV23",
+    "countercase_type": "推理条件",
+    "source_records": [
+      {
+        "ordinal": 103,
+        "paper_id": "P52c40635083d",
+        "title": "Large Language Model in Creative Work: The Role of Collaboration Modality and User Expertise",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00004",
+          "b00070",
+          "b00005",
+          "b00006",
+          "b00023",
+          "b00031"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 116,
+        "paper_id": "P58d3cd0ec5db",
+        "title": "Experimentation and startup performance: Evidence from A/B testing",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00005",
+          "b00035",
+          "b00016",
+          "b00017",
+          "b00031",
+          "b00033"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 141,
+        "paper_id": "P6dd1ed22793c",
+        "title": "Many Labs 4: Failure to Replicate Mortality Salience Effect With and Without Original Author Involvement",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00010",
+          "b00017"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 256,
+        "paper_id": "Pd4c7a52f0a2f",
+        "title": "Adaptive evolution shapes the present-day distribution of the thermal sensitivity of population growth rate",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "j00003",
+          "j00016",
+          "j00013",
+          "j00014"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 288,
+        "paper_id": "Peb521b731507",
+        "title": "Exploring the impact of nonverbal social behavior on learning outcomes in instructional video design",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "Par2",
+          "Par8"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      }
+    ]
+  },
+  {
+    "id": "CE19",
+    "overgeneralization_examined": "此前没人研究X-Y足以说明必要性，所有文章都必须首次",
+    "actual_condition_or_countercase": "95社论将空缺式四bullet明确列为负例，并区分观点重复与实证复现；应解释问题价值和关系依据。",
+    "effect_on_rule": "RV01 RV21 RV23 RV24",
+    "countercase_type": "明确负例及体裁边界",
+    "source_records": [
+      {
+        "ordinal": 57,
+        "paper_id": "P2a02382c5f6e",
+        "title": "Repetition Increases Perceived Truth Even for Known Falsehoods",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00005",
+          "b00011"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 95,
+        "paper_id": "P4d05c3846b5e",
+        "title": "General Triage, Geolocation Data, and Registered Revisions: A Peek Under the Hood of Collabra: Psychology",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00014",
+          "b00023",
+          "b00033"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 141,
+        "paper_id": "P6dd1ed22793c",
+        "title": "Many Labs 4: Failure to Replicate Mortality Salience Effect With and Without Original Author Involvement",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00010",
+          "b00017"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 148,
+        "paper_id": "P71f37e957a52",
+        "title": "Random Pruning Over-parameterized Neural Networks Can Improve Generalization: A Training Dynamics Analysis",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00020"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 307,
+        "paper_id": "Pf9017e3e6c49",
+        "title": "Triple checkpoint blockade of PD- 1, Tim- 3, and Lag- 3 enhances adoptive T cell immunotherapy in a mouse model of ovarian cancer",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00009",
+          "b00017"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      }
+    ]
+  },
+  {
+    "id": "CE20",
+    "overgeneralization_examined": "文献部分都要增加负面述评、三点不足和未来议程",
+    "actual_condition_or_countercase": "文献可完成定义、依据、比较或选择；局部出口往往是本研究要回答的问题。批评须具体且有后果。",
+    "effect_on_rule": "RV07 RV11 RV13 RV14 RV21 RV22",
+    "countercase_type": "任务边界",
+    "source_records": [
+      {
+        "ordinal": 2,
+        "paper_id": "P01073c665d42",
+        "title": "Determining the depth of surface charging layer of single Prussian blue nanoparticles with pseudocapacitive behaviors",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "Par3",
+          "Par8"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 40,
+        "paper_id": "P1c887b65b29b",
+        "title": "Moving developmental research online: comparing in-lab and webbased studies of model-based reinforcement learning",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00003",
+          "b00011"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 47,
+        "paper_id": "P22d83875bc81",
+        "title": "Effectiveness of a primary care-based integrated mobile health intervention for stroke management in rural China (SINEMA): A cluster-randomized controlled trial",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "j00009",
+          "j00011"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 98,
+        "paper_id": "P4e28200ebd68",
+        "title": "ROB-MEN: a tool to assess risk of bias due to missing evidence in network metaanalysis",
+        "screening_stratum": "adjacent_not_counted_as_review",
+        "inspected_annotation_units": [
+          "b00016",
+          "b00019"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 116,
+        "paper_id": "P58d3cd0ec5db",
+        "title": "Experimentation and startup performance: Evidence from A/B testing",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00005",
+          "b00035",
+          "b00016",
+          "b00017",
+          "b00031",
+          "b00033"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 257,
+        "paper_id": "Pd50b9b328670",
+        "title": "Causal-learn: Causal Discovery in Python",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00012",
+          "b00019"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      }
+    ]
+  },
+  {
+    "id": "CE21",
+    "overgeneralization_examined": "已发表文本的罗列、强措辞和引用都可作金标",
+    "actual_condition_or_countercase": "存在逐作者排列/重复动机、语法/断词、疑似引用用途不匹配和强因果词；保事实功能，不能照搬瑕疵。",
+    "effect_on_rule": "RV09 RV16 RV24",
+    "countercase_type": "来源缺陷与负例，非规则被逻辑推翻",
+    "source_records": [
+      {
+        "ordinal": 95,
+        "paper_id": "P4d05c3846b5e",
+        "title": "General Triage, Geolocation Data, and Registered Revisions: A Peek Under the Hood of Collabra: Psychology",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00014",
+          "b00023",
+          "b00033"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 102,
+        "paper_id": "P5296984e7241",
+        "title": "YOUTH ATTITUDES TO NATURE AND CLIMATE CHANGE: EVIDENCE FROM EUROPEAN SOCIAL SURVEY",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00007",
+          "b00016"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 104,
+        "paper_id": "P52fd822798dc",
+        "title": "Climate Change Concerns and the Performance of Green vs. Brown Stocks",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00014",
+          "b00035"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 254,
+        "paper_id": "Pd4034e25afa8",
+        "title": "Associations between long-term night shift work and incidence of chronic obstructive pulmonary disease: a prospective cohort study of 277,059 UK Biobank participants",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00011",
+          "b00013"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 297,
+        "paper_id": "Pf2a7d44af828",
+        "title": "Association between pre-pregnancy maternal stress and small for gestational age: a population-based retrospective cohort study",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00012",
+          "b00014"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      }
+    ]
+  },
+  {
+    "id": "CE22",
+    "overgeneralization_examined": "方法同词、结构相近或更一般就能直接判断优劣与优先权",
+    "actual_condition_or_countercase": "同轴比较仍需区分信息、对象层级、结果类型与假设；模型差别未必严格包含。",
+    "effect_on_rule": "RV02 RV06 RV21 RV24",
+    "countercase_type": "不可比性与推断限制",
+    "source_records": [
+      {
+        "ordinal": 11,
+        "paper_id": "P06b9d26e1d5e",
+        "title": "Supply Chain Transparency and Blockchain Design",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00014",
+          "b00033",
+          "b00028",
+          "b00030",
+          "b00032"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 46,
+        "paper_id": "P2203c69f3d31",
+        "title": "Score-based Causal Representation Learning: Linear and General Transformations",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00046",
+          "b00057",
+          "b00047",
+          "b00051",
+          "b00056"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 92,
+        "paper_id": "P4a9cc902a045",
+        "title": "Sample Complexity of the Linear Quadratic Regulator: A Reinforcement Learning Lens",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00012",
+          "b00021"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 238,
+        "paper_id": "Pbf32d8f102d1",
+        "title": "On Adaptive Stochastic Optimization for Streaming Data: A Newton’s Method with O(dN) Operations",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00008",
+          "b00027",
+          "b00028",
+          "b00029",
+          "b00030"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 240,
+        "paper_id": "Pc2cb11b8708d",
+        "title": "A data-driven approach to multi-stage stochastic linear optimization",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00010",
+          "b00023",
+          "b00017",
+          "b00020",
+          "b00021",
+          "b00022"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 253,
+        "paper_id": "Pd3ad9115ae19",
+        "title": "The Impact of Input and Output Farm Subsidies on Farmer Welfare, Income Disparity, and Consumer Surplus",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00015",
+          "b00036",
+          "b00029",
+          "b00034"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 292,
+        "paper_id": "Pee5491f6d808",
+        "title": "On the Generalization of Stochastic Gradient Descent with Momentum",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00017",
+          "b00030"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      }
+    ]
+  },
+  {
+    "id": "CE23",
+    "overgeneralization_examined": "主论点选好后可删除反向证据或将未支持改成全支持",
+    "actual_condition_or_countercase": "大数据纯ML反例、替代学习渠道、非互斥假说和相反情境要进入本研究问题定位。",
+    "effect_on_rule": "RV08 RV21 RV23 RV24",
+    "countercase_type": "反向证据与有条件综合",
+    "source_records": [
+      {
+        "ordinal": 72,
+        "paper_id": "P3911af886611",
+        "title": "Elevated CO2 mitigated warming- enhanced carbon loss from northern peatland",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00005",
+          "b00010"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 103,
+        "paper_id": "P52c40635083d",
+        "title": "Large Language Model in Creative Work: The Role of Collaboration Modality and User Expertise",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00004",
+          "b00070",
+          "b00005",
+          "b00006",
+          "b00023",
+          "b00031"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 116,
+        "paper_id": "P58d3cd0ec5db",
+        "title": "Experimentation and startup performance: Evidence from A/B testing",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00005",
+          "b00035",
+          "b00016",
+          "b00017",
+          "b00031",
+          "b00033"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 256,
+        "paper_id": "Pd4c7a52f0a2f",
+        "title": "Adaptive evolution shapes the present-day distribution of the thermal sensitivity of population growth rate",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "j00003",
+          "j00016",
+          "j00013",
+          "j00014"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 275,
+        "paper_id": "Pe31b89201afc",
+        "title": "Predicting human decisions with behavioral theories and machine learning",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00017",
+          "b00018",
+          "b00019",
+          "b00021"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 288,
+        "paper_id": "Peb521b731507",
+        "title": "Exploring the impact of nonverbal social behavior on learning outcomes in instructional video design",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "Par2",
+          "Par8"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 295,
+        "paper_id": "Pf0d2343042f3",
+        "title": "Climate Change, Firm Performance, and Investor Surprises",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00010",
+          "b00052"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      },
+      {
+        "ordinal": 309,
+        "paper_id": "Pff9f01dc77c6",
+        "title": "Does Employee Happiness Have an Impact on Productivity?∗",
+        "screening_stratum": "excluded_nonreview",
+        "inspected_annotation_units": [
+          "b00010",
+          "b00184",
+          "b00022",
+          "b00023",
+          "b00024",
+          "b00032",
+          "b00033"
+        ],
+        "evidence_scope": "已有引言拆解与所列标注的功能比较；观点指导作为指导性负例，不冒充实证效果验证"
+      }
+    ]
+  }
+]

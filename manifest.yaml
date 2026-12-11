@@ -1,0 +1,9 @@
+name: literature-review-en
+version: 0.5.6
+entry: SKILL.md
+description: "综合英文文献中的研究发现、观点与分歧，形成逻辑清晰、有文献依据的英文综述。"
+metadata:
+  version: 0.5.6
+  status: corpus-informed-conditional-rule-pilot
+  display_name: "英文文献综述"
+  product_copy: assets/product-copy.json

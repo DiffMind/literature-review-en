@@ -1,0 +1,4 @@
+interface:
+  display_name: "英文文献综述"
+  short_description: "综合英文文献中的研究发现、观点与分歧，形成逻辑清晰、有文献依据的英文综述。"
+  default_prompt: "打开 $literature-review-en。"
